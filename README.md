@@ -28,19 +28,20 @@ Java / Go · React 前端 · TypeScript / Node · Astro / Shell.
 
 业余游泳。 / Swims for fun.
 
-## 🔭 Now
-
-- **[smart-tab-pilot](https://github.com/BiuBiuHu/smart-tab-pilot)** — 跨窗口精确 URL 去重 + 任务导航图。Chrome MV3 侧边栏；商店审核中。 / Exact URL dedupe + task graph. Chrome MV3 side panel; store coming soon.
-- **[opc-skills](https://github.com/BiuBiuHu/opc-skills)** — Codex Skill，把 C 端应用和配套 B 端工作台的澄清、PRD、实现、测试、发布串成可审查流程。 / Codex Skill: reviewable clarify → PRD → impl → test → release for C-side apps + B-side workbenches.
-- **[AnPai.life](https://www.anpai.life)** — 任务 + 日历 + AI 规划，一个人走完整条软件生产链的实践场。 / Tasks + calendar + AI planning — a one-person full-delivery practice ground.
-- **[peak-lake.com](https://www.peak-lake.com)** — 记录研究过程，综合展示个人产品。 / Records the research process and showcases personal products in one place.
-
-## 🚀 Featured
+## 🚀 Open source / 开源项目
 
 | Project | 简介 / What it is |
 |---------|-------------------|
-| [smart-tab-pilot](https://github.com/BiuBiuHu/smart-tab-pilot) | 跨窗口精确 URL 去重 + 任务导航图归组的 Chrome MV3 侧边栏扩展。MIT。[站点](https://biubiuhu.github.io/smart-tab-pilot/) · Chrome Web Store 审核中<br>Exact URL dedupe (cross-window) + task navigation graph. Chrome MV3 side panel. MIT. [Site](https://biubiuhu.github.io/smart-tab-pilot/) · Store coming soon |
-| [opc-skills](https://github.com/BiuBiuHu/opc-skills) | Codex Skill：C 端业务 + B 端工作台的交付流水线。目标澄清 → PRD → UI → 架构 → 实现 → 测试 → 联调 → 发布评审。MIT<br>Codex Skill: C-side + B-side workbench pipeline. Clarify → PRD → UI → architecture → impl → test → integrate → release review. MIT |
+| [Mako](https://github.com/BiuBiuHu/mako) | 终端 AI 编码助手：读代码、改文件、跑测试，可恢复上次会话。[官网与下载](https://biubiuhu.github.io/mako/)，当前发行版支持 Apple 芯片 Mac。<br>Terminal AI coding assistant with resumable sessions. [Website and download](https://biubiuhu.github.io/mako/) for Apple silicon Macs. |
+| [OpenBot](https://github.com/BiuBiuHu/OpenBot) | 给个人 Agent 一台自己的电脑：在你的 Linux 服务器上操作浏览器和文件，可查看或接管远程桌面。单用户自托管 Alpha。<br>Give your agent a computer of its own: browser and file tasks on your Linux server, with a remote desktop you can take over. Single-user, self-hosted alpha. |
+| [Smart Tab Pilot](https://github.com/BiuBiuHu/smart-tab-pilot) | 跨窗口精确 URL 去重，按任务归组标签页。[Chrome 商店](https://chromewebstore.google.com/detail/smart-tab-pilot/acnhnhllaloccmnmdjcgmkmpbkpdegfd)<br>Exact URL deduplication across windows and task-based tab grouping. [Chrome Web Store](https://chromewebstore.google.com/detail/smart-tab-pilot/acnhnhllaloccmnmdjcgmkmpbkpdegfd) |
+| [OPC Skills](https://github.com/BiuBiuHu/opc-skills) | 给编程 Agent 用的交付 Skill，把 C 端产品和 B 端工作台从需求带到发布。<br>A coding-agent skill for shipping consumer apps and their operator consoles, from requirements to release. |
+| [Blog Writing](https://github.com/BiuBiuHu/blog-writing) | 从代码和发布记录写中英博客，支持配图与发布验证。<br>A Codex skill for turning firsthand engineering work into bilingual posts with diagrams and publication checks. |
+
+## 其他项目 / More projects
+
+| Project | 简介 / What it is |
+|---------|-------------------|
 | [one-pc-site](https://github.com/BiuBiuHu/one-pc-site) | 个人站（Astro）：博客、开源项目与服务，中英双语。[peak-lake.com](https://www.peak-lake.com)<br>Personal site (Astro): blog, open source, and services. Bilingual ZH/EN. |
 | [AnPai.life](https://www.anpai.life) | 任务 + 日历 + AI 规划，PC 与客户端同步。[发布仓库](https://github.com/BiuBiuHu/anpai-releases)<br>Tasks + calendar + AI planning, synced across PC and clients. [Releases](https://github.com/BiuBiuHu/anpai-releases) |
 | [api-set](https://github.com/BiuBiuHu/api-set) | 一键给 Claude Code / Codex 接入 [apistation](https://apistation.cn) 中转：密钥、限流、日志集中治理<br>One-shot Claude Code / Codex hookup to [apistation](https://apistation.cn): keys, rate limits, centralized logs |
@@ -49,7 +50,7 @@ Java / Go · React 前端 · TypeScript / Node · Astro / Shell.
 
 同一条线上的工具 / Same line of tools：[ai-workflow-kit](https://github.com/BiuBiuHu/ai-workflow-kit)（AI 研发流程模板 / AI delivery templates）、[claude-no-approve-bash](https://github.com/BiuBiuHu/claude-no-approve-bash)（Claude Code Skill：复杂 bash 少打断 / fewer bash-approval interrupts）、[autossh-multi-server](https://github.com/BiuBiuHu/autossh-multi-server)（多服务器 SSH 隧道 / multi-server SSH tunnels）、[cpdev](https://github.com/BiuBiuHu/cpdev)（git worktree + Claude 并行开发 / git worktrees + parallel Claude）。
 
-## ✍️ Latest posts
+## ✍️ Selected posts / 文章精选
 
 - [一个人，也可以做完一款产品：我的 OPC 软件研发实践](https://www.peak-lake.com/blog/opc-software-practice) · 2026-09-10
 - [Agent 长期记忆系统：从异步提取到混合检索的完整设计](https://www.peak-lake.com/blog/agent-memory-system) · 2026-09-07
