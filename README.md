@@ -32,7 +32,7 @@ Java / Go · React 前端 · TypeScript / Node · Astro / Shell.
 
 | Project | 简介 / What it is |
 |---------|-------------------|
-| [LuckyCat · 招财猫](https://github.com/BiuBiuHu/LuckyCat) | 用 LangGraph 做 A 股与 ETF 持仓复盘，默认记录到模拟台账，不自动实盘下单。<br>LangGraph-based portfolio review for China A-shares and ETFs. Paper ledger by default; no automatic live orders. |
+| [LuckyCat · 招财猫](https://luckycat.peak-lake.com/) | A 股与 ETF 持仓复盘，默认用模拟台账，不自动实盘下单。[源码 / Source](https://github.com/BiuBiuHu/LuckyCat)<br>AI-assisted portfolio review for China A-shares and ETFs. Paper ledger by default; no automatic live orders. |
 | [Mako](https://github.com/BiuBiuHu/mako) | 终端 AI 编码助手：读代码、改文件、跑测试，可恢复上次会话。[官网与下载](https://biubiuhu.github.io/mako/)，当前发行版支持 Apple 芯片 Mac。<br>Terminal AI coding assistant with resumable sessions. [Website and download](https://biubiuhu.github.io/mako/) for Apple silicon Macs. |
 | [OpenBot](https://github.com/BiuBiuHu/OpenBot) | 给个人 Agent 一台自己的电脑：在你的 Linux 服务器上操作浏览器和文件，可查看或接管远程桌面。单用户自托管 Alpha。<br>Give your agent a computer of its own: browser and file tasks on your Linux server, with a remote desktop you can take over. Single-user, self-hosted alpha. |
 | [Smart Tab Pilot](https://github.com/BiuBiuHu/smart-tab-pilot) | 跨窗口精确 URL 去重，按任务归组标签页。[Chrome 商店](https://chromewebstore.google.com/detail/smart-tab-pilot/acnhnhllaloccmnmdjcgmkmpbkpdegfd)<br>Exact URL deduplication across windows and task-based tab grouping. [Chrome Web Store](https://chromewebstore.google.com/detail/smart-tab-pilot/acnhnhllaloccmnmdjcgmkmpbkpdegfd) |
