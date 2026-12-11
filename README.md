@@ -36,6 +36,7 @@ Java / Go · React 前端 · TypeScript / Node · Astro / Shell.
 | [OpenBot](https://github.com/BiuBiuHu/OpenBot) | 给个人 Agent 一台自己的电脑：在你的 Linux 服务器上操作浏览器和文件，可查看或接管远程桌面。单用户自托管 Alpha。<br>Give your agent a computer of its own: browser and file tasks on your Linux server, with a remote desktop you can take over. Single-user, self-hosted alpha. |
 | [Smart Tab Pilot](https://github.com/BiuBiuHu/smart-tab-pilot) | 跨窗口精确 URL 去重，按任务归组标签页。[Chrome 商店](https://chromewebstore.google.com/detail/smart-tab-pilot/acnhnhllaloccmnmdjcgmkmpbkpdegfd)<br>Exact URL deduplication across windows and task-based tab grouping. [Chrome Web Store](https://chromewebstore.google.com/detail/smart-tab-pilot/acnhnhllaloccmnmdjcgmkmpbkpdegfd) |
 | [OPC Skills](https://github.com/BiuBiuHu/opc-skills) | 给编程 Agent 用的交付 Skill，把 C 端产品和 B 端工作台从需求带到发布。<br>A coding-agent skill for shipping consumer apps and their operator consoles, from requirements to release. |
+| [LuckyCat · 招财猫](https://github.com/BiuBiuHu/LuckyCat/tree/main) | 用 LangGraph 做 A 股与 ETF 持仓复盘，默认记录到模拟台账，不自动实盘下单。<br>LangGraph-based portfolio review for China A-shares and ETFs. Paper ledger by default; no automatic live orders. |
 | [Blog Writing](https://github.com/BiuBiuHu/blog-writing) | 从代码和发布记录写中英博客，支持配图与发布验证。<br>A Codex skill for turning firsthand engineering work into bilingual posts with diagrams and publication checks. |
 
 ## 其他项目 / More projects
